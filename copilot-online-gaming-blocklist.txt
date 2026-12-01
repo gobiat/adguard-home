@@ -229,3 +229,9 @@
 ||webgames-b3q.pages.dev^
 ||zynfexgame-arcade.pages.dev^
 ||space-shooter-x.onrender.com^
+
+# Auto-sweep 2026-12-01
+||bloxd.io^
+||veck.io^
+||blobgame.io^
+||snail.io^
