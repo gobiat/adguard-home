@@ -30,3 +30,5 @@ my.asfinag.at
 ||ogads-pa.googleapis.com^
 ||appsgrowthpromo-pa.googleapis.com^
 ||xgapromomanager-pa.googleapis.com^
+# Bark (parental-control vendor): www.bark.us is on a blocklist as a plain hosts entry; needed for market research
+||bark.us^
